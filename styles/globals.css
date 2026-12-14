@@ -1,53 +1,55 @@
-/* В этом файле уже написаны некоторые базовые стили, которые сбрасывают или преобразуют дефольное браузерное поведение.
-Здесь же лежит утилитарный класс visually-hidden на случай, если нужно скрыть какой-то элемент, но оставить доступным для скринридера.
-Вы можете изменять этот файл или дополнять. Но скорее всего, вам это не потребуется. */
+@import url("./variables.css");
 
 *,
-*::after,
-*::before {
+*::before,
+*::after {
   box-sizing: border-box;
 }
 
-body {
-  margin: 0;
+html {
+  min-inline-size: 320px;
+  scroll-behavior: smooth;
 }
 
+body,
 h1,
 h2,
-h3,
-h4,
-h5,
-h6,
-p,
-ul,
-ol,
-li {
+p {
   margin: 0;
-  padding: 0;
 }
 
-a {
-  color: inherit;
+button {
+  font: inherit;
 }
 
 button,
-input {
-  color: currentColor;
-  font-family: inherit;
-  font-size: inherit;
+a {
+  -webkit-tap-highlight-color: transparent;
 }
 
-ul,
-ol {
-  list-style: none;
+.page {
+  min-inline-size: 320px;
+  min-block-size: 100vh;
+  padding-block: 100px 30px;
+  color: var(--page-color);
+  background-color: #e7e7e7;
+  background-image: var(--page-background);
+  background-size: cover;
+  background-attachment: fixed;
+  font-family: var(--main-font);
+  font-variation-settings: "wght" var(--text-weight);
 }
 
-.visually-hidden {
-  position: absolute;
-  inline-size: 1px;
-  block-size: 1px;
-  overflow: hidden;
-  clip: rect(0 0 0 0);
-  clip-path: inset(50%);
-  white-space: nowrap;
+.content-width {
+  inline-size: var(--page-width);
+  margin-inline: auto;
+}
+
+img,
+svg {
+  display: block;
+}
+
+button {
+  color: inherit;
 }

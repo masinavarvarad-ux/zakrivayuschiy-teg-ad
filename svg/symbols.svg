@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <symbol id="diskette" viewBox="0 0 39 39">
+    <path d="M5 2h25l7 7v28H2V2h3zm3 3v11h23V5H8zm0 18v11h23V23H8zm4-17h11v7H12V6zm3 19h11v7H15v-7z" fill="currentColor"/>
+  </symbol>
+</svg>
