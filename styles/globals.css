@@ -1,55 +1,49 @@
-@import url("./variables.css");
-
 *,
-*::before,
-*::after {
-  box-sizing: border-box;
+*::after,
+*::before {
+    box-sizing: border-box;
 }
 
-html {
-  min-inline-size: 320px;
-  scroll-behavior: smooth;
+body {
+    margin: 0;
 }
 
-body,
 h1,
 h2,
-p {
-  margin: 0;
+h3,
+h4,
+h5,
+h6,
+p,
+ul,
+ol,
+li {
+    margin: 0;
+    padding: 0;
 }
 
-button {
-  font: inherit;
+a {
+    color: inherit;
 }
 
 button,
-a {
-  -webkit-tap-highlight-color: transparent;
+input {
+    color: currentColor;
+    font-family: inherit;
+    font-size: inherit;
 }
 
-.page {
-  min-inline-size: 320px;
-  min-block-size: 100vh;
-  padding-block: 100px 30px;
-  color: var(--page-color);
-  background-color: #e7e7e7;
-  background-image: var(--page-background);
-  background-size: cover;
-  background-attachment: fixed;
-  font-family: var(--main-font);
-  font-variation-settings: "wght" var(--text-weight);
+ul,
+ol {
+    list-style: none;
 }
 
-.content-width {
-  inline-size: var(--page-width);
-  margin-inline: auto;
-}
-
-img,
-svg {
-  display: block;
-}
-
-button {
-  color: inherit;
+.visually-hidden {
+    position: absolute;
+    inline-size: 1px;
+    block-size: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    clip-path: inset(50%);
+    white-space: nowrap;
 }
